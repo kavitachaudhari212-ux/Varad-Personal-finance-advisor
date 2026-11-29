@@ -1,6 +1,6 @@
 # 💰 Personal Finance Advisor Bot — Varad Chaudhari
 
-A personalized project maintained by **Varad Chaudhari**. This is an adapted fork of the original project by **Arnav Shete**. It is a full-stack personal finance web application built with **Python Flask** and **SQLite**. Track your income, expenses, savings, and get smart budget recommendations and AI-powered financial advice — all in a clean, responsive dashboard UI.
+A personalized project maintained by **Varad Chaudhari**. It is a full-stack personal finance web application built with **Python Flask** and **SQLite**. Track your income, expenses, savings, and get smart budget recommendations and AI-powered financial advice — all in a clean, responsive dashboard UI.
 
 ---
 
@@ -258,9 +258,7 @@ The AI advisor works in two modes:
 **Varad Chaudhari**  
 GitHub: [@kavitachaudhari212-ux](https://github.com/kavitachaudhari212-ux)
 
-## 🙏 Original Project & Attribution
 
-This repository is a customized fork/adaptation of [Arnav Shete’s Personal Finance Advisor](https://github.com/SheteArnav/personal-finance-advisor). The original project structure and functionality are retained; this version updates project presentation and maintainer details. Please refer to the original repository for upstream changes.
 
 ## 📄 License
 
